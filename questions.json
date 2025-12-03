@@ -1,0 +1,77 @@
+{
+  "heading": "SE6_Expository Writing Part 1",
+  "topics": [
+    {
+      "heading": "Expository Writing Part 1",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Complete the following sentence using the correct word/idiom:<br> “Trying to convince him to follow the safety rules is like __________; he refuses to listen every single time.”"
+    ],
+    "options": [
+      { "text": "Daunting" },
+      { "text": "Fraternity" },
+      { "text": "Bang your head against a brick wall" },
+      { "text": "Beat something into someone's head" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "What is the meaning of the word “Daunting”?"
+    ],
+    "options": [
+      { "text": "Encouraging and motivating" },
+      { "text": "Difficult, intimidating, or overwhelming" },
+      { "text": "Related to a social group or brotherhood" },
+      { "text": "To repeatedly teach someone something forcefully" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Complete the sentence using the correct option:<br> “University life helped him find a supportive __________ where everyone shared common goals.”"
+    ],
+    "options": [
+      { "text": "Daunting" },
+      { "text": "Fraternity" },
+      { "text": "Bang your head against a brick wall" },
+      { "text": "Beat something into someone's head" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "What does the idiom “Beat something into someone's head” mean?"
+    ],
+    "options": [
+      { "text": "To force someone to remember or learn something through constant repetition" },
+      { "text": "To become part of a close-knit community" },
+      { "text": "To attempt something that is hopeless" },
+      { "text": "To face a challenging or intimidating task" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Complete the sentence with the correct option:<br> “The task looked extremely __________ at first, but she handled it confidently once she understood the steps.”"
+    ],
+    "options": [
+      { "text": "Daunting" },
+      { "text": "Fraternity" },
+      { "text": "Bang your head against a brick wall" },
+      { "text": "Beat something into someone's head" }
+    ],
+    "answer": 0
+  }
+]
+
+
+    }
+  ]
+}
